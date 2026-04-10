@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Context Assistant",
+  "version": "1.0",
+  "description": "Summarize, translate, and extract data from any webpage",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["http://localhost:5000/*"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
